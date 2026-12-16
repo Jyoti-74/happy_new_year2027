@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b1a">
+  <meta name="description" content="A magical New Year fireworks celebration. Count down to midnight and launch your own colorful fireworks display.">
+  <meta name="keywords" content="newyear2026, fireworkswebsite, htmlfireworks, cssanimation, jsfireworks, newyearwebsite, frontendproject, htmlcssjs, fireworksanimation, newyearanimation, webdevelopmentproject, codingforbeginners, studentproject, festivewebsite, creativewebsite, animationwebsite, newyear2026website, webdesignideas, frontendlearning, htmlproject, cssproject, jsproject, newyearfireworks, fireworks2026, webdeveloper, programmingstudent, learncoding, webanimation, creativecoding, festivalproject, newyearcoding, fireworksjs, frontenddeveloper, websiteanimation, htmlcsslearning, javascriptlearning, newyeardesign, modernwebsite, uiuxdesign, fireworksdisplay, newyeareffect, webprojects, studentcoding, learnfrontend, creativefrontend, 2026celebration">
+  <title>Midnight Sky — New Year Fireworks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sky" aria-label="Colorful animated New Year fireworks"></canvas>
+  <div class="sky-shade" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="brand-mark">✳</span> MIDNIGHT SKY</a>
+    <div class="top-note"><span class="live-dot"></span> A NIGHT TO REMEMBER</div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow"><span></span> THE COUNTDOWN IS ON <span></span></p>
+      <h1>Make a wish.<br><em>Meet the new year.</em></h1>
+      <p class="intro">Here’s to fresh starts, bright hopes,<br class="desktop-break"> and a sky full of possibility.</p>
+      <div class="countdown" aria-label="Countdown to New Year">
+        <div class="time-card"><strong id="days">000</strong><span>DAYS</span></div><i>:</i>
+        <div class="time-card"><strong id="hours">00</strong><span>HOURS</span></div><i>:</i>
+        <div class="time-card"><strong id="minutes">00</strong><span>MINUTES</span></div><i>:</i>
+        <div class="time-card"><strong id="seconds">00</strong><span>SECONDS</span></div>
+      </div>
+      <button class="launch" id="launch"><span class="spark">✦</span> Launch fireworks <span class="arrow">↗</span></button>
+      <p class="tap-note">OR TAP ANYWHERE IN THE SKY</p>
+    </section>
+    <div class="year-stamp" aria-hidden="true"><span>WELCOME</span><strong id="target-year">2027</strong><span>A NEW CHAPTER</span></div>
+  </main>
+  <footer><span>MADE FOR THE MOMENT</span><span class="footer-center">WISHING YOU A BRIGHT NEW YEAR</span><span>EST. AT MIDNIGHT <b>✦</b></span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
