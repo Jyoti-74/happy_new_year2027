@@ -3,39 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#070b1a">
-  <meta name="description" content="A magical New Year fireworks celebration. Count down to midnight and launch your own colorful fireworks display.">
+  <meta name="theme-color" content="#071020">
+  <meta name="description" content="A romantic New Year 2027 story beneath a sky full of fireworks.">
   <meta name="keywords" content="newyear2026, fireworkswebsite, htmlfireworks, cssanimation, jsfireworks, newyearwebsite, frontendproject, htmlcssjs, fireworksanimation, newyearanimation, webdevelopmentproject, codingforbeginners, studentproject, festivewebsite, creativewebsite, animationwebsite, newyear2026website, webdesignideas, frontendlearning, htmlproject, cssproject, jsproject, newyearfireworks, fireworks2026, webdeveloper, programmingstudent, learncoding, webanimation, creativecoding, festivalproject, newyearcoding, fireworksjs, frontenddeveloper, websiteanimation, htmlcsslearning, javascriptlearning, newyeardesign, modernwebsite, uiuxdesign, fireworksdisplay, newyeareffect, webprojects, studentcoding, learnfrontend, creativefrontend, 2026celebration">
-  <title>Midnight Sky — New Year Fireworks</title>
+  <title>Happy New Year 2027 — A Little Love Story</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
 </head>
 <body>
-  <canvas id="sky" aria-label="Colorful animated New Year fireworks"></canvas>
-  <div class="sky-shade" aria-hidden="true"></div>
-  <header class="topbar">
-    <a class="brand" href="#top"><span class="brand-mark">✳</span> MIDNIGHT SKY</a>
-    <div class="top-note"><span class="live-dot"></span> A NIGHT TO REMEMBER</div>
-  </header>
-  <main id="top">
-    <section class="hero">
-      <p class="eyebrow"><span></span> THE COUNTDOWN IS ON <span></span></p>
-      <h1>Make a wish.<br><em>Meet the new year.</em></h1>
-      <p class="intro">Here’s to fresh starts, bright hopes,<br class="desktop-break"> and a sky full of possibility.</p>
-      <div class="countdown" aria-label="Countdown to New Year">
-        <div class="time-card"><strong id="days">000</strong><span>DAYS</span></div><i>:</i>
-        <div class="time-card"><strong id="hours">00</strong><span>HOURS</span></div><i>:</i>
-        <div class="time-card"><strong id="minutes">00</strong><span>MINUTES</span></div><i>:</i>
-        <div class="time-card"><strong id="seconds">00</strong><span>SECONDS</span></div>
-      </div>
-      <button class="launch" id="launch"><span class="spark">✦</span> Launch fireworks <span class="arrow">↗</span></button>
-      <p class="tap-note">OR TAP ANYWHERE IN THE SKY</p>
+  <div class="night-glow"></div>
+  <div id="world" aria-label="A romantic New Year 2027 3D animation with a couple, roses, and fireworks"></div>
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <header class="masthead"><span class="brand"><i>✦</i> A NIGHT TO REMEMBER</span><span class="date">DECEMBER 31 <b>·</b> 2026</span></header>
+  <main>
+    <section class="title-card">
+      <p class="kicker"><span></span> WHEN THE CLOCK STRIKES MIDNIGHT <span></span></p>
+      <h1>HAPPY NEW YEAR<br><em>2027</em></h1>
+      <p class="title-note">A new year. A thousand little beginnings.</p>
     </section>
-    <div class="year-stamp" aria-hidden="true"><span>WELCOME</span><strong id="target-year">2027</strong><span>A NEW CHAPTER</span></div>
+    <div class="dialogue" id="dialogue" aria-live="polite">“Happy New Year, My Special One! <span>♥</span>”</div>
+    <div class="final-note" id="finalNote" aria-live="polite">May this year bring endless happiness,<br>love and beautiful memories. <span>♥</span></div>
   </main>
-  <footer><span>MADE FOR THE MOMENT</span><span class="footer-center">WISHING YOU A BRIGHT NEW YEAR</span><span>EST. AT MIDNIGHT <b>✦</b></span></footer>
-  <script src="script.js"></script>
+  <footer class="footnote"><span>MADE OF starlight &amp; roses</span><span class="heart-mark">♡</span><span>HERE’S TO US, AND WHAT’S TO COME</span></footer>
+  <script type="module" src="script.js"></script>
 </body>
 </html>
